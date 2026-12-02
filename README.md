@@ -1,4 +1,4 @@
 # General
 This is my first Git Repository
 <br>
-Author- Alanka
+Author- Aruna Alanka
